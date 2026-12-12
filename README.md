@@ -1,4 +1,4 @@
-# AI ಕಲಿಕಾ ಪಯಣ (AI Learning Journey)
+# AI Learning Journey
 
 A personal, single-user, offline-first PWA learning tracker built with React, TypeScript, Vite, Tailwind CSS, Dexie (IndexedDB), and `vite-plugin-pwa`.
 
