@@ -1,0 +1,102 @@
+@import '@fontsource/noto-sans-kannada/400.css';
+@import '@fontsource/noto-sans-kannada/500.css';
+@import '@fontsource/noto-sans-kannada/600.css';
+@import '@fontsource/noto-sans-kannada/700.css';
+@import '@fontsource/inter/400.css';
+@import '@fontsource/inter/500.css';
+@import '@fontsource/inter/600.css';
+@import '@fontsource/inter/700.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 228 33% 97%; /* #F5F6FA */
+    --foreground: 226 35% 13%; /* #161B2E */
+    --card: 0 0% 100%; /* #FFFFFF */
+    --card-foreground: 226 35% 13%;
+    --surface-2: 225 38% 95%; /* #ECEFF7 */
+    --primary: 231 46% 43%; /* #3B4A9E */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 225 30% 92%;
+    --secondary-foreground: 226 35% 18%;
+    --muted: 225 26% 93%;
+    --muted-foreground: 221 17% 40%; /* #556078 */
+    --accent: 231 45% 93%;
+    --accent-foreground: 231 46% 35%;
+    --success: 157 65% 34%; /* #1E8E63 */
+    --warning: 36 71% 42%; /* #B7791F */
+    --destructive: 36 71% 42%; /* Amber instead of red */
+    --destructive-foreground: 0 0% 100%;
+    --border: 224 27% 85%; /* #D7DDEA */
+    --input: 224 25% 82%;
+    --ring: 231 46% 43%;
+    --radius: 14px;
+  }
+
+  .dark {
+    --background: 218 22% 7%; /* #0E1116 */
+    --foreground: 220 33% 92%; /* #E6EAF2 */
+    --card: 217 24% 11%; /* #151A22 */
+    --card-foreground: 220 33% 92%;
+    --surface-2: 219 26% 15%; /* #1C2330 */
+    --primary: 229 100% 78%; /* #8EA2FF */
+    --primary-foreground: 218 22% 9%;
+    --secondary: 219 26% 15%; /* #1C2330 */
+    --secondary-foreground: 220 33% 92%;
+    --muted: 219 26% 15%;
+    --muted-foreground: 216 18% 66%; /* #9AA6B8 */
+    --accent: 229 45% 20%;
+    --accent-foreground: 229 100% 84%;
+    --success: 154 57% 60%; /* #5FD3A1 */
+    --warning: 40 84% 69%; /* #F2C46D */
+    --destructive: 40 84% 69%; /* Amber instead of red */
+    --destructive-foreground: 218 22% 9%;
+    --border: 218 22% 21%; /* #2A3342 */
+    --input: 218 22% 24%;
+    --ring: 229 100% 78%; /* #8EA2FF */
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-weight: 600;
+  }
+
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

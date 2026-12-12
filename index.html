@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="kn" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0E1116" />
+    <meta
+      name="description"
+      content="AI ಕಲಿಕಾ ಪಯಣ (AI Learning Journey) — Personal offline-first AI Engineering learning tracker"
+    />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="apple-touch-icon" href="/icon-192.png" />
+    <title>AI ಕಲಿಕಾ ಪಯಣ · AI Learning Journey</title>
+    <script>
+      (function () {
+        try {
+          var theme = localStorage.getItem('ai-kalika-theme') || 'dark';
+          var isDark =
+            theme === 'dark' ||
+            (theme === 'system' &&
+              window.matchMedia &&
+              window.matchMedia('(prefers-color-scheme: dark)').matches);
+          var root = document.documentElement;
+          if (isDark) {
+            root.classList.add('dark');
+          } else {
+            root.classList.remove('dark');
+          }
+          var lang = localStorage.getItem('ai-kalika-lang');
+          if (lang === 'kn' || lang === 'en') {
+            root.lang = lang;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
